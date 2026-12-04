@@ -3,7 +3,7 @@ cv:
   headline: AI Engineer | OeAD Grant @ DPU (Austria) | PhD | Medical Image Analysis | Computational Pathology | GNNs & Foundation Models | RAG, Hybrid Search & Document AI
   email: "nemat.saeidi@gmail.com, saeidi.n@eng.ui.ac.ir"
   location: Wiener Neustadt, Austria
-  summary: "AI engineer and researcher (PhD in Artificial Intelligence) with 8 years of experience across applied machine learning, computer vision, generative AI, information retrieval, and medical image analysis. Currently the sole AI specialist at a startup, responsible for multilingual hybrid search and RAG over enterprise data, and for intelligent document processing with OCR, vision-language models, and LLM-based structured extraction. Research focuses on graph neural networks and foundation models for medical image retrieval and computational pathology, published in Q1/Q2 journals."
+  summary: "AI engineer and researcher (PhD in Artificial Intelligence) with 8 years of experience across applied machine learning, computer vision, generative AI, information retrieval, and medical image analysis. Currently the AI specialist at Azno Co., responsible for multilingual hybrid search and RAG over enterprise data, and for intelligent document processing with OCR, vision-language models, and LLM-based structured extraction. Research focuses on graph neural networks and foundation models for medical image retrieval and computational pathology, published in Q1/Q2 journals."
   social_networks:
     - network: GitHub
       username: nematollahsaeidi
@@ -49,12 +49,12 @@ cv:
           - "GPA: 17.65/20"
           - "Thesis: Intelligent Agent-based Social Simulation Model using Reinforcement Learning."
     Experience:
-      - company: Startup
+      - company: Azno Co.
         position: AI Engineer
         location: Tehran, Iran (Remote)
         start_date: 2026-04
         end_date: present
-        summary: Sole AI specialist at a startup, with end-to-end responsibility for the company's AI services.
+        summary: AI specialist at Azno Co., with end-to-end responsibility for the company's AI services.
         highlights:
           - "Multilingual (Persian/English) hybrid search over enterprise data: lexical and semantic retrieval, reranking, LLM-based relevance scoring, and grounded answer generation."
           - "Asynchronous OCR and vision-language-model pipelines that convert documents and conversations into structured data, with LLM-based extraction, validation, and template-driven conversational generation."
@@ -92,9 +92,7 @@ cv:
           - Designed and executed evaluations of model accuracy, speed, and reliability; identified and reported anomalies in AI systems.
           - Drafted requests for proposals (RFPs) and business plans for initiatives in the AI open innovation ecosystem.
           - Authored technical articles and research briefs for the FANAP Research Team.
-          - "Medical image search engine (Dec 2022–Sep 2023): worked on retrieval and classification using attention-based adversarial variational graph autoencoders, pretrained models, and approximate nearest-neighbor search."
           - "Drawing-robot motion planning (Mar–Jul 2022): developed image-processing methods to extract contours for a drawing robot."
-          - Worked within an agile process using daily standups, sprint retrospectives, backlog grooming, and continuous integration in two-week sprints.
       - company: FANAP Co.
         position: Data Scientist
         location: Tehran, Iran (Hybrid)
@@ -110,7 +108,6 @@ cv:
           - "Transaction analysis (Aug 2019–Jan 2020): clustered customer behavior in credit-card transactions to support fraud detection, including money-laundering and tax-evasion analysis."
           - "Recommendation system (Mar–Aug 2019): developed sequence-to-sequence ranking, association rules, hybrid/content-based/collaborative filtering, customer clustering, and feature engineering for candidate generation."
           - "Marketing analysis and product prediction (Oct 2018–Feb 2019): applied CatBoost, XGBoost, LightGBM, ensemble methods, and multilayer perceptrons across business datasets."
-          - Collaborated on fraud detection, chatbot, video surveillance, recommendation, and customer behavior analysis services.
           - Worked in two-week agile sprints with daily standups, retrospectives, backlog grooming, and continuous integration.
     Publications:
       - title: "Unfolding Graph Convolutional Networks: Architectures, Use Cases, and Trends"
@@ -228,12 +225,12 @@ cv:
       - name: Multilingual Hybrid Search & RAG Platform
         date: "2026"
         summary: Retrieval and retrieval-augmented generation over enterprise data in Persian and English. Combines lexical and semantic retrieval with rank fusion and optional reranking, an LLM-based relevance-scoring layer with strict output validation, streamed grounded answers, voice search, and a data ingestion and synchronization service.
-        location: Startup
+        location: Azno
 
       - name: Intelligent Document Processing Platform
         date: "2026"
         summary: Document-AI services converting documents and conversations into structured data, in Persian and English. Asynchronous OCR with vision-language models, LLM-based extraction and validation, multi-provider LLM orchestration with local fallback, template-driven conversational generation, PII redaction, and full observability.
-        location: Startup
+        location: Azno
 
       - name: Leveraging Medical Foundation Model Features in Graph Neural Network-Based Retrieval of Breast Histopathology Images
         date: "2025"
