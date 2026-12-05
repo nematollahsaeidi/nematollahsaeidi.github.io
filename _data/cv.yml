@@ -73,7 +73,7 @@ cv:
           - Implemented real-time face recognition pipelines using YOLO for detection and ArcFace ResNet100 / InsightFace for recognition.
       - company: Danube Private University Austria (DPU), MIAAI Group
         position: AI Researcher
-        location: TFZ, Austria (Hybrid)
+        location: TFZ, Austria (On-site)
         start_date: 2023-09
         end_date: 2025-09
         summary: Researched medical image retrieval and classification in the Medical Image Analysis & Artificial Intelligence (MIAAI) group.
