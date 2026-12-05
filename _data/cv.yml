@@ -353,13 +353,14 @@ cv:
         date: "2011"
         awarder: Islamic Azad University Najaf Abad, Iran
     Technical Skills:
-      - bullet: "**Generative AI and LLMs** — Generative AI, Large Language Models (LLM), Local LLMs, Retrieval-Augmented Generation (RAG), Prompt Engineering, Finetuning LLMs, Pretraining LLMs, Hugging Face, Transformers, Vector indexing, Voice Chat, LangChain, Ollama, Sentence Transformers, Whisper, Coqui TTS, ChromaDB"
-      - bullet: "**Medical Image Analysis** — Histopathology image analysis, Digital Pathology, Foundation Models, Graph Neural Networks"
+      - bullet: "**Medical Image Analysis** — Computational pathology, foundation models, graph neural networks, image retrieval, image classification, image processing and reconstruction"
+      - bullet: "**Generative AI and LLMs** — Generative AI, Large Language Models (LLM), Local LLMs, Retrieval-Augmented Generation (RAG), Prompt Engineering, LLM Finetuning, Hugging Face, Transformers, Vector indexing, LangChain, Ollama, Whisper, Coqui TTS"
       - bullet: "**Computer Vision** — OpenCV, Detectron2, Approximate Nearest Neighbor Search, ImageAI, Darknet, YOLO, ArcFace, InsightFace, NVIDIA NeMo TitaNet, Resemblyzer"
-      - bullet: "**Machine Learning and Deep Learning** — PyTorch, TensorFlow, Keras, Gradient Boosting (CatBoost, LightGBM, XGBoost), Scikit-learn"
-      - bullet: "**Programming and Tools** — Python, MATLAB, NetLogo, Git, LaTeX, Flask, RESTful WebServices, Postman, Pytest, Flask-RESTful, Docker, PyCharm, Jupyter, Anaconda"
-      - bullet: "**Data** — Tableau, DASK, Elasticsearch, NumPy, Pandas, Matplotlib, SQL Server, Faiss"
-      - bullet: "**Research and Professional** — Research and Development (R&D), Agile Methodologies, Microsoft Office, WordPress"
+      - bullet: "**Machine Learning and Deep Learning** — PyTorch, TensorFlow, Keras, Scikit-learn"
+      - bullet: "**Programming and Tools** — Python, MATLAB, NetLogo, Git, LaTeX, FastAPI, Streamlit, Postman, Pytest, Flask-RESTful, Docker, PyCharm, Jupyter, Anaconda"
+      - bullet: "**Data** — MinIO, Faiss, Elasticsearch, ChromaDB, Tableau, NumPy, Pandas, DASK, Matplotlib"
+      - bullet: "**Web Development** — Bootstrap, CSS, JavaScript, WordPress"
+      - bullet: "**Research and Professional** — Research and Development (R&D), Agile Methodologies, Microsoft Office"
       - bullet: "**OS** — Windows, Linux"
     Certifications:
       - bullet: "**Pretraining LLMs** — DeepLearning.AI (2025). [Link](https://learn.deeplearning.ai/accomplishments/b7e0b2f6-5ac5-45dd-a5af-442689cc913f?usp=sharing)"
