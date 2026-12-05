@@ -358,7 +358,7 @@ cv:
       - bullet: "**Computer Vision** — OpenCV, Detectron2, Approximate Nearest Neighbor Search, ImageAI, Darknet, YOLO, ArcFace, InsightFace, NVIDIA NeMo TitaNet, Resemblyzer"
       - bullet: "**Machine Learning and Deep Learning** — PyTorch, TensorFlow, Keras, Scikit-learn"
       - bullet: "**Programming and Tools** — Python, MATLAB, NetLogo, Git, LaTeX, FastAPI, Streamlit, Postman, Pytest, Flask-RESTful, Docker, PyCharm, Jupyter, Anaconda"
-      - bullet: "**Data** — MinIO, Faiss, Elasticsearch, ChromaDB, Tableau, NumPy, Pandas, DASK, Matplotlib"
+      - bullet: "**Data** — PostgreSQL, MinIO, Faiss, Elasticsearch, ChromaDB, Tableau, NumPy, Pandas, DASK, Matplotlib"
       - bullet: "**Web Development** — Bootstrap, CSS, JavaScript, WordPress"
       - bullet: "**Research and Professional** — Research and Development (R&D), Agile Methodologies, Microsoft Office"
       - bullet: "**OS** — Windows, Linux"
