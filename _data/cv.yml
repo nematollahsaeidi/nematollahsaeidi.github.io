@@ -1,7 +1,7 @@
 cv:
   name: Nematollah (Emad) Saeidi
   headline: AI Engineer | OeAD Grant @ DPU (Austria) | PhD | Medical Image Analysis | Computational Pathology | GNNs & Foundation Models | RAG, Hybrid Search & Document AI
-  email: "nemat.saeidi@gmail.com, saeidi.n@eng.ui.ac.ir"
+  email: "nemat.saeidi@gmail.com, saeidi.n@eng.ui.ac.ir, nematollah.saeidi@dp-uni.ac.at"
   location: Wiener Neustadt, Austria
   summary: "AI engineer and researcher (PhD in Artificial Intelligence) with 8 years of experience across applied machine learning, computer vision, generative AI, information retrieval, and medical image analysis. Currently the AI specialist at Azno Co., responsible for multilingual hybrid search and RAG over enterprise data, and for intelligent document processing with OCR, vision-language models, and LLM-based structured extraction. Research focuses on graph neural networks and foundation models for medical image retrieval and computational pathology, published in Q1/Q2 journals."
   social_networks:
@@ -54,11 +54,11 @@ cv:
         location: Tehran, Iran (Remote)
         start_date: 2026-04
         end_date: present
-        summary: AI specialist at Azno Co., with end-to-end responsibility for the company's AI services.
+        summary: AI specialist at Azno Co., with responsibility for the company's AI services.
         highlights:
           - "Multilingual (Persian/English) hybrid search over enterprise data: lexical and semantic retrieval, reranking, LLM-based relevance scoring, and grounded answer generation."
-          - "Asynchronous OCR and vision-language-model pipelines that convert documents and conversations into structured data, with LLM-based extraction, validation, and template-driven conversational generation."
-          - "Multi-provider LLM orchestration with failover and local fallback, PII redaction, observability, streaming APIs, and fully on-premises deployment for sensitive data."
+          - "OCR and vision-language-model pipelines that convert documents and conversations into structured data, with LLM-based extraction, validation, and template-driven conversational generation."
+          - "Multi-provider LLM orchestration with failover and local fallback, PII redaction, observability, and streaming APIs."
       - company: Hyrcan Technology Development Co.
         position: AI Engineer
         location: Tehran, Iran (Hybrid)
@@ -76,11 +76,10 @@ cv:
         location: TFZ, Austria (Hybrid)
         start_date: 2023-09
         end_date: 2025-09
-        summary: Researched medical image retrieval and histopathology image analysis in the Medical Image Analysis & Artificial Intelligence (MIAAI) group.
+        summary: Researched medical image retrieval and classification in the Medical Image Analysis & Artificial Intelligence (MIAAI) group.
         highlights:
-          - Investigated graph neural networks and foundation models for content-based medical image retrieval.
+          - Investigated graph neural networks and foundation models for medical image retrieval.
           - Worked on histopathological image classification using nuclei-based graph convolutional networks and foundation-model features.
-          - Applied image classification, nuclei segmentation, and generative modeling methods to medical image analysis.
       - company: FANAP Co.
         position: Marketing Data Scientist
         location: Tehran, Iran (Remote)
@@ -89,7 +88,7 @@ cv:
         summary: Supported AI service evaluation and business development while contributing to applied research projects.
         highlights:
           - Collaborated with cross-functional teams to troubleshoot and optimize more than 10 deployed AI services.
-          - Designed and executed evaluations of model accuracy, speed, and reliability; identified and reported anomalies in AI systems.
+          - Designed and executed evaluations of model accuracy, speed, and reliability.
           - Drafted requests for proposals (RFPs) and business plans for initiatives in the AI open innovation ecosystem.
           - Authored technical articles and research briefs for the FANAP Research Team.
           - "Drawing-robot motion planning (Mar–Jul 2022): developed image-processing methods to extract contours for a drawing robot."
@@ -108,7 +107,7 @@ cv:
           - "Transaction analysis (Aug 2019–Jan 2020): clustered customer behavior in credit-card transactions to support fraud detection, including money-laundering and tax-evasion analysis."
           - "Recommendation system (Mar–Aug 2019): developed sequence-to-sequence ranking, association rules, hybrid/content-based/collaborative filtering, customer clustering, and feature engineering for candidate generation."
           - "Marketing analysis and product prediction (Oct 2018–Feb 2019): applied CatBoost, XGBoost, LightGBM, ensemble methods, and multilayer perceptrons across business datasets."
-          - Worked in two-week agile sprints with daily standups, retrospectives, backlog grooming, and continuous integration.
+          - Worked in two-week agile sprints with daily standups, backlog grooming, and continuous integration.
     Publications:
       - title: "Unfolding Graph Convolutional Networks: Architectures, Use Cases, and Trends"
         authors:
@@ -229,7 +228,7 @@ cv:
 
       - name: Intelligent Document Processing Platform
         date: "2026"
-        summary: Document-AI services converting documents and conversations into structured data, in Persian and English. Asynchronous OCR with vision-language models, LLM-based extraction and validation, multi-provider LLM orchestration with local fallback, template-driven conversational generation, PII redaction, and full observability.
+        summary: Document-AI services converting documents and conversations into structured data, in Persian and English. OCR with vision-language models, LLM-based extraction and validation, multi-provider LLM orchestration with local fallback, template-driven conversational generation, PII redaction, and full observability.
         location: Azno
 
       - name: Leveraging Medical Foundation Model Features in Graph Neural Network-Based Retrieval of Breast Histopathology Images
@@ -358,14 +357,10 @@ cv:
       - bullet: "**Medical Image Analysis** — Histopathology image analysis, Digital Pathology, Foundation Models, Graph Neural Networks"
       - bullet: "**Computer Vision** — OpenCV, Detectron2, Approximate Nearest Neighbor Search, ImageAI, Darknet, YOLO, ArcFace, InsightFace, NVIDIA NeMo TitaNet, Resemblyzer"
       - bullet: "**Machine Learning and Deep Learning** — PyTorch, TensorFlow, Keras, Gradient Boosting (CatBoost, LightGBM, XGBoost), Scikit-learn"
-      - bullet: "**Programming and Tools** — Python, MATLAB, NetLogo, Git, LaTeX, Flask, RESTful WebServices, Postman, Pytest, Flask-RESTful, Docker, PyCharm, Jupyter, Anaconda, Linux"
+      - bullet: "**Programming and Tools** — Python, MATLAB, NetLogo, Git, LaTeX, Flask, RESTful WebServices, Postman, Pytest, Flask-RESTful, Docker, PyCharm, Jupyter, Anaconda"
       - bullet: "**Data** — Tableau, DASK, Elasticsearch, NumPy, Pandas, Matplotlib, SQL Server, Faiss"
       - bullet: "**Research and Professional** — Research and Development (R&D), Agile Methodologies, Microsoft Office, WordPress"
-    Research Interests:
-      - bullet: "**Medical Image Analysis & Computational Pathology** — Medical Image Analysis, Digital Pathology, Foundation Models"
-      - bullet: "**Large Language Models & Generative AI** — Retrieval-Augmented Generation (RAG), Prompt Engineering, Fine-tuning, Generative Models, Vision-Language Models"
-      - bullet: "**Information Retrieval & Document AI** — Hybrid Search, Semantic Search, Reranking, OCR, Structured Information Extraction"
-      - bullet: "**Graph Neural Networks** — Graph Convolutional Networks, Graph Autoencoders, Graph-based Representation Learnin"
+      - bullet: "**OS** — Windows, Linux"
     Certifications:
       - bullet: "**Pretraining LLMs** — DeepLearning.AI (2025). [Link](https://learn.deeplearning.ai/accomplishments/b7e0b2f6-5ac5-45dd-a5af-442689cc913f?usp=sharing)"
       - bullet: "**Finetuning Large Language Models** — DeepLearning.AI (2025). [Link](https://learn.deeplearning.ai/accomplishments/d7953221-639a-4242-9f30-e16989a46719?usp=sharing)"
